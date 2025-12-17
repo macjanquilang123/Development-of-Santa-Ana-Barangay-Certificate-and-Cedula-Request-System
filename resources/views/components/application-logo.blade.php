@@ -1,0 +1,1 @@
+<img src="/images/barangay-logo.png" {{ $attributes }} />
